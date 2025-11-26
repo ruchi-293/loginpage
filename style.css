@@ -1,0 +1,39 @@
+body{
+    font-family: Arial,sans-serif;
+    background-color:#f2f2f2 ;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height :100vh;
+
+}
+.loginpage{
+    background-color: pink;
+    /* width :300px; */
+    padding :100px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.5)
+}
+.loginpage h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.loginpage input{
+    width :100%;
+    padding:10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px; 
+}
+.loginpage button{
+    width:110%;
+    padding:10px;
+    background-color:#4CAF50;
+    border:none;
+    cursor:pointer;
+    border-radius: 5px;
+    
+}
+.loginpage button:hover{
+    background-color:#45a049;
+}
